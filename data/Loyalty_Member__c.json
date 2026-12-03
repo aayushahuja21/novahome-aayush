@@ -1,0 +1,14 @@
+{
+  "records": [
+    { "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyRef1" }, "Customer__c": "@ContactRef1", "Email__c": "priya.sharma@novahome-demo.com", "Phone__c": "+91-9810011001", "Tier__c": "Platinum", "Points_Balance__c": 12500, "Lifetime_Spend__c": 185000.00 },
+    { "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyRef2" }, "Customer__c": "@ContactRef2", "Email__c": "rahul.verma@novahome-demo.com", "Phone__c": "+91-9810011002", "Tier__c": "Gold", "Points_Balance__c": 7800, "Lifetime_Spend__c": 112000.00 },
+    { "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyRef3" }, "Customer__c": "@ContactRef3", "Email__c": "ananya.iyer@novahome-demo.com", "Phone__c": "+91-9810011003", "Tier__c": "Platinum", "Points_Balance__c": 15200, "Lifetime_Spend__c": 210000.00 },
+    { "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyRef4" }, "Customer__c": "@ContactRef4", "Email__c": "vikram.nair@novahome-demo.com", "Phone__c": "+91-9810011004", "Tier__c": "Silver", "Points_Balance__c": 3200, "Lifetime_Spend__c": 48000.00 },
+    { "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyRef5" }, "Customer__c": "@ContactRef5", "Email__c": "neha.kapoor@novahome-demo.com", "Phone__c": "+91-9810011005", "Tier__c": "Gold", "Points_Balance__c": 8900, "Lifetime_Spend__c": 129500.00 },
+    { "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyRef6" }, "Customer__c": "@ContactRef6", "Email__c": "arjun.mehta@novahome-demo.com", "Phone__c": "+91-9810011006", "Tier__c": "Bronze", "Points_Balance__c": 1100, "Lifetime_Spend__c": 22000.00 },
+    { "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyRef7" }, "Customer__c": "@ContactRef7", "Email__c": "kavita.reddy@novahome-demo.com", "Phone__c": "+91-9810011007", "Tier__c": "Gold", "Points_Balance__c": 6400, "Lifetime_Spend__c": 96000.00 },
+    { "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyRef8" }, "Customer__c": "@ContactRef8", "Email__c": "rohan.kulkarni@novahome-demo.com", "Phone__c": "+91-9810011008", "Tier__c": "Platinum", "Points_Balance__c": 14100, "Lifetime_Spend__c": 198000.00 },
+    { "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyRef9" }, "Customer__c": "@ContactRef9", "Email__c": "meera.joshi@novahome-demo.com", "Phone__c": "+91-9810011009", "Tier__c": "Silver", "Points_Balance__c": 2700, "Lifetime_Spend__c": 41500.00 },
+    { "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyRef10" }, "Customer__c": "@ContactRef10", "Email__c": "siddharth.rao@novahome-demo.com", "Phone__c": "+91-9810011010", "Tier__c": "Bronze", "Points_Balance__c": 950, "Lifetime_Spend__c": 18500.00 }
+  ]
+}

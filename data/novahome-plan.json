@@ -1,0 +1,6 @@
+[
+  { "sobject": "Contact", "saveRefs": true, "resolveRefs": false, "files": ["Contact.json"] },
+  { "sobject": "Warranty__c", "saveRefs": false, "resolveRefs": true, "files": ["Warranty__c.json"] },
+  { "sobject": "Loyalty_Member__c", "saveRefs": false, "resolveRefs": true, "files": ["Loyalty_Member__c.json"] },
+  { "sobject": "Shipment__c", "saveRefs": false, "resolveRefs": true, "files": ["Shipment__c.json"] }
+]

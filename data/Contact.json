@@ -1,0 +1,14 @@
+{
+  "records": [
+    { "attributes": { "type": "Contact", "referenceId": "ContactRef1" }, "FirstName": "Priya", "LastName": "Sharma", "Email": "priya.sharma@novahome-demo.com", "Phone": "+91-9810011001" },
+    { "attributes": { "type": "Contact", "referenceId": "ContactRef2" }, "FirstName": "Rahul", "LastName": "Verma", "Email": "rahul.verma@novahome-demo.com", "Phone": "+91-9810011002" },
+    { "attributes": { "type": "Contact", "referenceId": "ContactRef3" }, "FirstName": "Ananya", "LastName": "Iyer", "Email": "ananya.iyer@novahome-demo.com", "Phone": "+91-9810011003" },
+    { "attributes": { "type": "Contact", "referenceId": "ContactRef4" }, "FirstName": "Vikram", "LastName": "Nair", "Email": "vikram.nair@novahome-demo.com", "Phone": "+91-9810011004" },
+    { "attributes": { "type": "Contact", "referenceId": "ContactRef5" }, "FirstName": "Neha", "LastName": "Kapoor", "Email": "neha.kapoor@novahome-demo.com", "Phone": "+91-9810011005" },
+    { "attributes": { "type": "Contact", "referenceId": "ContactRef6" }, "FirstName": "Arjun", "LastName": "Mehta", "Email": "arjun.mehta@novahome-demo.com", "Phone": "+91-9810011006" },
+    { "attributes": { "type": "Contact", "referenceId": "ContactRef7" }, "FirstName": "Kavita", "LastName": "Reddy", "Email": "kavita.reddy@novahome-demo.com", "Phone": "+91-9810011007" },
+    { "attributes": { "type": "Contact", "referenceId": "ContactRef8" }, "FirstName": "Rohan", "LastName": "Kulkarni", "Email": "rohan.kulkarni@novahome-demo.com", "Phone": "+91-9810011008" },
+    { "attributes": { "type": "Contact", "referenceId": "ContactRef9" }, "FirstName": "Meera", "LastName": "Joshi", "Email": "meera.joshi@novahome-demo.com", "Phone": "+91-9810011009" },
+    { "attributes": { "type": "Contact", "referenceId": "ContactRef10" }, "FirstName": "Siddharth", "LastName": "Rao", "Email": "siddharth.rao@novahome-demo.com", "Phone": "+91-9810011010" }
+  ]
+}
